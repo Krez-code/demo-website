@@ -1,0 +1,9 @@
+{
+  "badge": "60-SECOND QUIZ",
+  "headline": "Get 30% off the perfect template for your business",
+  "description": "Answer a few short questions and get matched with a website template perfect for your business, with 30% off.",
+  "cta": {
+    "label": "Take the quiz",
+    "href": "/quiz"
+  }
+}

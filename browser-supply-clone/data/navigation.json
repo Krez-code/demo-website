@@ -1,0 +1,28 @@
+{
+  "logo": {
+    "text": "NexFrame",
+    "href": "/"
+  },
+  "links": [
+    { "label": "Templates", "href": "/templates" },
+    { "label": "Live examples", "href": "/live-examples" },
+    { "label": "Support", "href": "/support" },
+    { "label": "Blog", "href": "/blog" }
+  ],
+  "social": [
+    {
+      "label": "Follow on X (Twitter)",
+      "href": "https://x.com/browsersuply",
+      "icon": "x"
+    },
+    {
+      "label": "Watch on YouTube",
+      "href": "https://youtube.com/@browsersuply",
+      "icon": "youtube"
+    }
+  ],
+  "cta": {
+    "label": "Bundle",
+    "href": "/bundle"
+  }
+}

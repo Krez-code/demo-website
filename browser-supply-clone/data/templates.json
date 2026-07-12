@@ -1,0 +1,128 @@
+{
+  "heading": "Premium templates built to drive results",
+  "description": "Pick a template, swap in your content, and launch. Your professional business website can be live today.",
+  "viewAllLabel": "View all",
+  "viewAllHref": "/templates",
+  "templates": [
+    {
+      "id": "selene",
+      "name": "Selene",
+      "badge": "NEW",
+      "category": "AI SaaS",
+      "price": "$129 USD",
+      "href": "/templates/selene",
+      "image": "https://framerusercontent.com/assets/giZNSxxsU70FwAyC41BzhRuSKU.mp4",
+      "tags": [
+        "AI SaaS"
+      ]
+    },
+    {
+      "id": "traction",
+      "name": "Traction",
+      "badge": null,
+      "category": "SaaS",
+      "price": "$129 USD",
+      "href": "/templates/traction",
+      "image": "https://framerusercontent.com/assets/JJOJjt6a4FXkQggD1CfcIrMTQBs.mp4",
+      "tags": [
+        "SaaS"
+      ]
+    },
+    {
+      "id": "zenna",
+      "name": "Zenna",
+      "badge": null,
+      "category": "AGENCY",
+      "price": "$99 USD",
+      "href": "/templates/zenna",
+      "image": "https://framerusercontent.com/assets/YSbF8OESHSbh608eBQqp8msHA.mp4",
+      "tags": [
+        "Agency"
+      ]
+    },
+    {
+      "id": "nova",
+      "name": "Nova",
+      "badge": null,
+      "category": "Portfolio",
+      "price": "$129 USD",
+      "href": "/templates/nova",
+      "image": "https://framerusercontent.com/assets/jiZ1xo9EVg3oZV9MN9NY8TLl3E.mp4",
+      "tags": [
+        "Portfolio"
+      ]
+    },
+    {
+      "id": "talentify",
+      "name": "Talentify",
+      "badge": null,
+      "category": "Job Board",
+      "price": "$129 USD",
+      "href": "/templates/talentify",
+      "image": "https://framerusercontent.com/assets/AaTTiVz5ijj8cnTBnwbSPydb0.mp4",
+      "tags": [
+        "Job Board"
+      ]
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian",
+      "badge": null,
+      "category": "Real Estate",
+      "price": "$129 USD",
+      "href": "/templates/meridian",
+      "image": "https://framerusercontent.com/assets/UhHrKhcrhV3BqnKIX98HSwfDds.mp4",
+      "tags": [
+        "Real Estate"
+      ]
+    },
+    {
+      "id": "apex",
+      "name": "Apex",
+      "badge": null,
+      "category": "Startup",
+      "price": "$129 USD",
+      "href": "/templates/apex",
+      "image": "https://framerusercontent.com/assets/giZNSxxsU70FwAyC41BzhRuSKU.mp4",
+      "tags": [
+        "Startup"
+      ]
+    },
+    {
+      "id": "lumina",
+      "name": "Lumina",
+      "badge": null,
+      "category": "Coaching",
+      "price": "$129 USD",
+      "href": "/templates/lumina",
+      "image": "https://framerusercontent.com/assets/JJOJjt6a4FXkQggD1CfcIrMTQBs.mp4",
+      "tags": [
+        "Coaching"
+      ]
+    },
+    {
+      "id": "harbor",
+      "name": "Harbor",
+      "badge": null,
+      "category": "SaaS",
+      "price": "$129 USD",
+      "href": "/templates/harbor",
+      "image": "https://framerusercontent.com/assets/YSbF8OESHSbh608eBQqp8msHA.mp4",
+      "tags": [
+        "SaaS"
+      ]
+    },
+    {
+      "id": "crest",
+      "name": "Crest",
+      "badge": null,
+      "category": "Agency",
+      "price": "$129 USD",
+      "href": "/templates/crest",
+      "image": "https://framerusercontent.com/assets/jiZ1xo9EVg3oZV9MN9NY8TLl3E.mp4",
+      "tags": [
+        "Agency"
+      ]
+    }
+  ]
+}

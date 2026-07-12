@@ -1,0 +1,18 @@
+{
+  "badge": "FRAMER TEMPLATES",
+  "headline": {
+    "line1": "Website templates",
+    "line2Normal": "designed to",
+    "line2Italic": "convert"
+  },
+  "description": "Launch your online business today using an easy-to-customize Framer website template without writing a single line of code.",
+  "stats": [
+    { "value": "6+", "label": "Years building sites" },
+    { "value": "2k+", "label": "Templates sold" },
+    { "value": "5/5", "label": "Template rating" }
+  ],
+  "cta": {
+    "label": "Browse templates",
+    "href": "/templates"
+  }
+}

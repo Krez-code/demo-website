@@ -1,0 +1,31 @@
+{
+  "headline": "No coding or design experience required",
+  "description": "Easily make edits, customise your pages, and update your content so you don't have to pay an agency every time you want to make a change.",
+  "badge": "DESIGNING + BUILDING HIGH-PERFORMING WEBSITES",
+  "features": [
+    {
+      "id": "access",
+      "icon": "layers",
+      "title": "Instant access to chosen template",
+      "description": "Get immediate access to your template and start customizing right away."
+    },
+    {
+      "id": "updates",
+      "icon": "refresh",
+      "title": "Lifetime template updates",
+      "description": "Access every future improvement and addition at no extra cost."
+    },
+    {
+      "id": "framer",
+      "icon": "framer",
+      "title": "3 months Framer Pro",
+      "description": "Three months of Framer Pro included so you can publish your site instantly."
+    },
+    {
+      "id": "tutorials",
+      "icon": "play",
+      "title": "Step-by-step video tutorials",
+      "description": "Follow along with detailed videos that walk you through every part of customization."
+    }
+  ]
+}

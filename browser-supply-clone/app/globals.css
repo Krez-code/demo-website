@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+/* ===== Tailwind v4 Theme ===== */
+@theme {
+  --font-sans: "Inter", "Inter Display", system-ui, -apple-system, sans-serif;
+  --font-serif: "Gambetta", Georgia, serif;
+
+  /* Design tokens from browser.supply */
+  --color-background: #000000;
+  --color-surface: #141414;
+  --color-surface-2: #1c1c1c;
+  --color-surface-3: #212121;
+  --color-border: #2b2b2b;
+  --color-border-light: #3d3d3d;
+  --color-text-primary: #ffffff;
+  --color-text-muted: #ababab;
+  --color-text-dim: #5e5e5e;
+  --color-accent-orange: #d1762c;
+  --color-accent-orange-muted: rgba(209, 118, 44, 0.08);
+  --color-accent-purple: #9061ff;
+  --color-accent-green: #33d478;
+}
+
+/* ===== Base ===== */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  overflow-x: hidden;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* ===== Scrollbar ===== */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #000; }
+::-webkit-scrollbar-thumb { background: #2b2b2b; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #3d3d3d; }
+
+/* ===== Marquee animations ===== */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes marquee-reverse {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee 55s linear infinite;
+}
+.marquee-track-reverse {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-reverse 55s linear infinite;
+}
+.marquee-track:hover,
+.marquee-track-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* ===== Hero blob animation ===== */
+@keyframes blobPulse {
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.8; }
+  40%       { transform: scale(1.08) translate(10px, -12px); opacity: 1; }
+  70%       { transform: scale(0.94) translate(-8px, 10px); opacity: 0.65; }
+}
+
+.hero-blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+  will-change: transform, opacity;
+  animation: blobPulse 9s ease-in-out infinite;
+}
+
+/* ===== Utilities ===== */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

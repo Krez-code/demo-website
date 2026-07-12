@@ -1,0 +1,41 @@
+{
+  "logo": {
+    "text": "NexFrame",
+    "href": "/"
+  },
+  "tagline": "Launch your online business with a premium Framer website template.",
+  "social": [
+    {
+      "label": "X (Twitter)",
+      "href": "https://x.com/browsersuply",
+      "icon": "x"
+    },
+    {
+      "label": "YouTube",
+      "href": "https://youtube.com/@browsersuply",
+      "icon": "youtube"
+    }
+  ],
+  "columns": [
+    {
+      "links": [
+        { "label": "Templates", "href": "/templates" },
+        { "label": "Live examples", "href": "/live-examples" },
+        { "label": "Bundle", "href": "/bundle" },
+        { "label": "Blog", "href": "/blog" }
+      ]
+    },
+    {
+      "links": [
+        { "label": "Support", "href": "/support" },
+        { "label": "Privacy", "href": "/privacy" }
+      ]
+    }
+  ],
+  "copyright": {
+    "text": "© 2026 NexFrame.",
+    "framerText": "Framer",
+    "framerHref": "https://framer.com",
+    "suffix": "website templates"
+  }
+}

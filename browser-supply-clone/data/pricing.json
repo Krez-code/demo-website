@@ -1,0 +1,47 @@
+{
+  "badge": "PRICING",
+  "heading": "Need one template or all of them?",
+  "description": "Perfect for agencies and freelancers looking to deliver high-quality results at lightning speed.",
+  "plans": [
+    {
+      "id": "single",
+      "type": "ONE-TIME PAYMENT",
+      "name": "Single template",
+      "price": "$99",
+      "description": "Choose a template best suited for you.",
+      "featured": false,
+      "cta": {
+        "label": "Browse templates",
+        "href": "/templates"
+      },
+      "features": [
+        { "icon": "layers", "text": "Instant access to chosen template" },
+        { "icon": "refresh", "text": "Lifetime template updates" },
+        { "icon": "framer", "text": "3 months Framer Pro" },
+        { "icon": "play", "text": "Step-by-step video tutorials" }
+      ]
+    },
+    {
+      "id": "bundle",
+      "type": "ONE-TIME PAYMENT",
+      "name": "Bundle",
+      "price": "$399",
+      "originalPrice": "$1,881",
+      "description": "Every template, unlimited sites. Build however you want.",
+      "featured": true,
+      "cta": {
+        "label": "Get the bundle",
+        "href": "/bundle"
+      },
+      "features": [
+        { "icon": "layers", "text": "All current templates" },
+        { "icon": "globe", "text": "Early access to all future templates" },
+        { "icon": "refresh", "text": "Lifetime template updates" },
+        { "icon": "infinity", "text": "Use on unlimited sites" },
+        { "icon": "framer", "text": "3 months Framer Pro" },
+        { "icon": "play", "text": "Step-by-step video tutorials" },
+        { "icon": "support", "text": "Priority support" }
+      ]
+    }
+  ]
+}
